@@ -66,16 +66,23 @@
 
   .su-hero__media {
     right: 0;
-    width: fit-content;
-    min-width: 0;
-    min-height: unset;
+    height: 100%;
+    width: 100%;
     background: transparent;
-    aspect-ratio: 3/2;
     position: relative;
 
-    @include grid-media-min("2xl") {
+    @include grid-media-min("lg") {
+      min-height: 580px;
+    }
+
+    @include grid-media-min("xl") {
       min-height: 620px;
       position: relative;
+    }
+
+    img {
+      aspect-ratio: unset;
+      position: absolute;
     }
   }
 
@@ -92,10 +99,6 @@
     .su-hero__card {
       left: 0;
       max-width: 500px;
-
-      @include grid-media-max("lg") {
-        width: calc(50% - 70px);
-      }
 
       @include grid-media-max("md") {
         width: calc(100% - 70px);
@@ -120,10 +123,6 @@
     .su-hero__card {
       right: 0;
       max-width: 500px;
-
-      @include grid-media-max("lg") {
-        width: calc(50% - 70px);
-      }
 
       @include grid-media-max("md") {
         width: calc(100% - 70px);
