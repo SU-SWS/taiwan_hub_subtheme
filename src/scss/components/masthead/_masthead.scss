@@ -1,5 +1,10 @@
 @charset "UTF-8";
 
+// Masthead inner section spacing
+.su-masthead--inner > section:last-of-type {
+  padding-top: 0;
+}
+
 // skip nav look
 .su-skipnav {
   background-color: $su-color-white;
@@ -17,10 +22,11 @@
 }
 
 // Adjust if global message is applied
-.block-taiwan-hub-subtheme-config-pages-stanford-global-msg ~ .curved-background {
+.block-taiwan-hub-subtheme-config-pages-stanford-global-msg
+  ~ .curved-background {
   height: 45%;
 
-  @include grid-media-min('lg') {
+  @include grid-media-min("lg") {
     height: 63%;
   }
 }
@@ -33,7 +39,7 @@
   .su-lockup {
     z-index: 10010;
 
-    @include grid-media-min('2xl') {
+    @include grid-media-min("2xl") {
       max-width: fit-content;
     }
 
@@ -49,7 +55,7 @@
       color: $su-color-white;
     }
 
-    @include grid-media-min('sm') {
+    @include grid-media-min("sm") {
       a {
         display: flex;
       }
@@ -65,23 +71,23 @@
         padding-left: 7px;
 
         .su-lockup__line1 {
-          margin-top: -.7rem;
+          margin-top: -0.7rem;
           margin-left: unset;
         }
 
         .su-lockup__line2 {
-          line-height: .7em;
-          margin-top: .3rem;
+          line-height: 0.7em;
+          margin-top: 0.3rem;
           margin-left: unset;
         }
       }
     }
   }
 
-  >section:last-of-type {
+  > section:last-of-type {
     margin-bottom: 4rem;
 
-    @include grid-media-min('2xl') {
+    @include grid-media-min("2xl") {
       flex-wrap: nowrap;
     }
   }
@@ -93,6 +99,6 @@
     flex: unset;
     padding: 3rem;
     background: $su-color-black;
-    opacity: .9;
+    opacity: 0.9;
   }
 }
